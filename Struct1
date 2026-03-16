@@ -1,0 +1,20 @@
+#include <stdio.h>
+// Estrutura criada
+struct circulo {
+    float raio, diametro, circunferencia;
+};
+int main()
+{
+// Atribuindo valores as variáveis
+    struct circulo c;
+    printf("Digita um raio ai bixin ");
+    scanf("%f", &c.raio);
+    c.diametro = 2 * c.raio;
+    c.circunferencia = 2 * 3.14159 * c.raio;
+// Mostrando na tela os resultados
+    printf("O raio é: %f\n", c.raio);
+    printf("O diametro é: %f\n", c.diametro);
+    printf("O diametro é: %f", c.circunferencia);
+    
+    return 0;
+}
